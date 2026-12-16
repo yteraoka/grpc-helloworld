@@ -17,6 +17,13 @@
         "lockFileMaintenance"
       ],
       "automerge": true
+    },
+    {
+      "description": "Digest updates often have no release timestamp, so do not wait for minimumReleaseAge",
+      "matchUpdateTypes": [
+        "digest"
+      ],
+      "minimumReleaseAge": null
     }
   ]
 }

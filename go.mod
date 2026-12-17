@@ -2,10 +2,10 @@ module github.com/yteraoka/grpc-helloworld
 
 go 1.26.0
 
-toolchain go1.27.3
+toolchain go1.27.5
 
 require (
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 	google.golang.org/grpc/examples v0.0.0-20261216122510-17285c739f95
 )
 

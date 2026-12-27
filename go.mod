@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	google.golang.org/grpc v1.86.0
-	google.golang.org/grpc/examples v0.0.0-20261217174503-80aaccd1c867
+	google.golang.org/grpc/examples v0.0.0-20261224102300-698819aca0bc
 )
 
 require (
